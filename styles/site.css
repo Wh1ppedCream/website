@@ -334,6 +334,32 @@ h3 {
   align-items: baseline;
 }
 
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.project-shot {
+  margin: 0;
+}
+
+.project-image {
+  width: 100%;
+  aspect-ratio: 9 / 19.5;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--surface-border);
+  background: rgba(17, 17, 17, 0.04);
+}
+
+.project-shot figcaption {
+  margin-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
