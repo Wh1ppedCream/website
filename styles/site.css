@@ -276,6 +276,10 @@ h3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
+.single-card {
+  grid-template-columns: minmax(0, 640px);
+}
+
 .stack-grid,
 .writing-list {
   display: grid;
